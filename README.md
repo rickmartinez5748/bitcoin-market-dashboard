@@ -1,9 +1,7 @@
 # Bitcoin Market Dashboard
 
-This repository contains my **Bitcoin Market Dashboard** project, developed as part of my Data Connections coursework.  
-The dashboard compares the **Bitcoin Trade Volume vs. Transaction Volume Ratio (TVTVR)** with **Bitcoin Days Destroyed (Cumulative) – BCDDC** from the Nasdaq Data Link BCHAIN database.  
-The project demonstrates API integration, data visualization, and explanatory storytelling in a Flask web application.
-
+Bitcoin Market Dashboard
+This dashboard was developed to compare two key blockchain metrics: Trade Volume vs. Transaction Volume Ratio (TVTVR) and Bitcoin Days Destroyed (Cumulative) – BCDDC. The goal was to explore how trading activity and coin-holding behavior evolve over time, especially during major market movements. Using data retrieved from Nasdaq Data Link, I visualized these metrics in a clean and interactive layout, allowing users to observe correlations and detect possible shifts in market sentiment. The project demonstrates my ability to work with APIs, perform data transformation, and design dashboards that communicate financial insights effectively.
 ---
 
 ## Features
